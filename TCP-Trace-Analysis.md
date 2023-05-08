@@ -23,7 +23,7 @@
 * The initial (absolute) sequence number of the client is 4268144644 and the initial (absolute) sequence number of the server is 597822772. The initial (absolute) sequence numbers of the client and server in a TCP connection are arbitrary numbers chosen by each side independently during handshake. One reason we feel that this behavior is expected is because of security reasons, by randomizing the initial sequence numbers, an element of unpredictability is added which helps protect against potential security threats.
 
 (c) Which bytes in the TCP segments represent the chat message data? How can you find out?<br/>
-* The chat message data is represented by the last frame of bytes. Using the packet details on the bottom left of the Wireshark application, we are able to see that when the chat message is a part of the segment, it is the last block of bytes in the data.  
+* The chat message data is represented by the last frame of bytes and is the TCP segment length. Using the packet details on the bottom left of the Wireshark application, we are able to see that when the chat message is a part of the segment, it is the last block of bytes in the data.  
 
 
 (d) Which flags are used in segments that carry chat messages?<br/>
