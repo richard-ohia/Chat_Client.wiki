@@ -31,6 +31,8 @@
 * ACK (Acknowledge)
 
 (e) Where in the trace are the segments that carry chat messages acknowledged by the TCP protocol? Where are they acknowledged by the application?<br/>
+* In the TCP protocol, we see that a chat message is acknowledge when we see the PSH followed by the ACK flag.
+* In the application, we see that a chat message is acknowledge when we receive one of our output messages.![Output to String](output_text.png)
 
 (f) How do the sequence and acknowledgment numbers change during the trace? Is this expected?<br/>
 * During the TCP three-way handshake, the initial sequence numbers are exchanged. After multiple runs, we believe the (absolute/raw) sequence number of the first segment sent by the sender (client) is an arbitrary value, while the (raw) acknowledgment number in the segment sent by the receiver (server) is set to the initial sequence number incremented by 1. To complete the handshake, the third segment's sequence number is the initial sequence number incremented by 1 and the acknowledgment number is the receiver's initial sequence number incremented by 1. 
