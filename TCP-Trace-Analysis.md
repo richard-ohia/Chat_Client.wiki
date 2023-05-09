@@ -34,7 +34,7 @@
 * In the TCP protocol, we see that a chat message is acknowledge when we see the PSH followed by the ACK flag.
 * In the application, we see that a chat message is acknowledge when we receive one of our output messages.
 
-![Output to String](https://github.com/richard-ohia/Chat_Client/blob/7fef9eaa4a53c917d99386a8890492b0106c9848/output_text.png)
+![Output to String](https://github.com/richard-ohia/Chat_Client/blob/1bdb07b89826822e8b10db09c3273efa4c11212a/app_ack.png)
 
 (f) How do the sequence and acknowledgment numbers change during the trace? Is this expected?<br/>
 * During the TCP three-way handshake, the initial sequence numbers are exchanged. After multiple runs, we believe the (absolute/raw) sequence number of the first segment sent by the sender (client) is an arbitrary value, while the (raw) acknowledgment number in the segment sent by the receiver (server) is set to the initial sequence number incremented by 1. To complete the handshake, the third segment's sequence number is the initial sequence number incremented by 1 and the acknowledgment number is the receiver's initial sequence number incremented by 1. 
